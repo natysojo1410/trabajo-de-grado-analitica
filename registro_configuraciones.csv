@@ -1,0 +1,22 @@
+id,etapa,configuracion,detalle,metrica,valor,fecha
+1,pronostico,Promedio móvil 22 días,horizonte 1 dias,QLIKE,0.511,2026-11-30
+2,pronostico,"EWMA (0,94)",horizonte 1 dias,QLIKE,0.4799,2026-11-30
+3,pronostico,HAR,horizonte 1 dias,QLIKE,0.4971,2026-11-30
+4,pronostico,HAR en logaritmos,horizonte 1 dias,QLIKE,0.4303,2026-11-30
+5,pronostico,Lineal ampliado (13 variables),horizonte 1 dias,QLIKE,0.4051,2026-11-30
+6,pronostico,Gradient boosting (3 variables HAR),horizonte 1 dias,QLIKE,0.4248,2026-11-30
+7,pronostico,Gradient boosting (13 variables),horizonte 1 dias,QLIKE,0.3981,2026-11-30
+8,pronostico,Promedio móvil 22 días,horizonte 21 dias,QLIKE,0.3141,2026-11-30
+9,pronostico,"EWMA (0,94)",horizonte 21 dias,QLIKE,0.2817,2026-11-30
+10,pronostico,HAR,horizonte 21 dias,QLIKE,0.3512,2026-11-30
+11,pronostico,HAR en logaritmos,horizonte 21 dias,QLIKE,0.2235,2026-11-30
+12,pronostico,Lineal ampliado (13 variables),horizonte 21 dias,QLIKE,0.212,2026-11-30
+13,pronostico,Gradient boosting (3 variables HAR),horizonte 21 dias,QLIKE,0.231,2026-11-30
+14,pronostico,Gradient boosting (13 variables),horizonte 21 dias,QLIKE,0.2427,2026-11-30
+15,portafolio,Partes iguales (1/N),"rebalanceo mensual, ventana 252 dias",volatilidad anual %,17.15,2026-11-30
+16,portafolio,"Mínima varianza, matriz muestral, sin restricción","rebalanceo mensual, ventana 252 dias",volatilidad anual %,15.11,2026-11-30
+17,portafolio,"Mínima varianza, matriz muestral, sin ventas en corto","rebalanceo mensual, ventana 252 dias",volatilidad anual %,12.36,2026-11-30
+18,portafolio,"Mínima varianza, contracción Ledoit-Wolf, sin restricción","rebalanceo mensual, ventana 252 dias",volatilidad anual %,12.82,2026-11-30
+19,portafolio,"Mínima varianza, contracción Ledoit-Wolf, sin ventas en corto","rebalanceo mensual, ventana 252 dias",volatilidad anual %,12.33,2026-11-30
+20,portafolio,"Mínima varianza, volatilidad HAR + correlación contraída","rebalanceo mensual, ventana 252 dias",volatilidad anual %,12.92,2026-11-30
+21,portafolio,"Mínima varianza, volatilidad gradient boosting + correlación contraída","rebalanceo mensual, ventana 252 dias",volatilidad anual %,12.72,2026-11-30

@@ -1,0 +1,135 @@
+{
+  "tickers_solicitados": 127,
+  "tickers_descargados": 125,
+  "filas_crudas": 660250,
+  "variables_crudas": 8,
+  "fecha_min": "2005-01-03",
+  "fecha_max": "2025-12-30",
+  "duplicados": 0,
+  "faltantes_por_col": {
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "adj_close": 0,
+    "volume": 0
+  },
+  "dias_bursatiles": 5282,
+  "tickers_cobertura_completa": 125,
+  "filas_ohlc_incoherente": 0,
+  "filas_volumen_cero": 3,
+  "filas_rango_cero": 7,
+  "eventos_corporativos_grandes": 7,
+  "eventos_legitimos": 6,
+  "eventos_error_fuente": 1,
+  "detalle_eventos": [
+    {
+      "fecha": "2011-01-20",
+      "ticker": "AIG",
+      "retorno_precio_pct": -15.4,
+      "retorno_ajustado_fuente_pct": 2.0,
+      "error_fuente": false
+    },
+    {
+      "fecha": "2016-07-05",
+      "ticker": "DHR",
+      "retorno_precio_pct": 3.6,
+      "retorno_ajustado_fuente_pct": 61.2,
+      "error_fuente": true
+    },
+    {
+      "fecha": "2014-11-26",
+      "ticker": "KLAC",
+      "retorno_precio_pct": -20.0,
+      "retorno_ajustado_fuente_pct": -0.5,
+      "error_fuente": false
+    },
+    {
+      "fecha": "2007-04-02",
+      "ticker": "MO",
+      "retorno_precio_pct": -22.3,
+      "retorno_ajustado_fuente_pct": 3.5,
+      "error_fuente": false
+    },
+    {
+      "fecha": "2008-03-31",
+      "ticker": "MO",
+      "retorno_precio_pct": -69.9,
+      "retorno_ajustado_fuente_pct": -2.5,
+      "error_fuente": false
+    },
+    {
+      "fecha": "2007-07-02",
+      "ticker": "MS",
+      "retorno_precio_pct": -15.0,
+      "retorno_ajustado_fuente_pct": 2.4,
+      "error_fuente": false
+    },
+    {
+      "fecha": "2007-08-29",
+      "ticker": "PGR",
+      "retorno_precio_pct": -9.0,
+      "retorno_ajustado_fuente_pct": -0.1,
+      "error_fuente": false
+    }
+  ],
+  "filas_limpias": 660125,
+  "vol_anual_media_pct": {
+    "rv_cc": 31.77,
+    "rv_oc": 26.21,
+    "rv_park": 26.75,
+    "rv_gk": 26.96,
+    "rv_rs": 27.24,
+    "rv_d": 32.48,
+    "rv_yz": 32.62
+  },
+  "varianza_nocturna_pct_media": 31.4,
+  "varianza_nocturna_pct_min": 19.2,
+  "varianza_nocturna_pct_max": 43.2,
+  "eficiencia_intradia": {
+    "rv_oc": 1.0,
+    "rv_park": 2.81,
+    "rv_gk": 3.22,
+    "rv_rs": 2.87
+  },
+  "ret_media_anual_pct": 10.44,
+  "ret_vol_anual_pct": 31.76,
+  "ret_asimetria": -0.42,
+  "ret_curtosis_exceso": 35.1,
+  "ret_mas_de_5_desv": 2538,
+  "ret_mas_de_5_desv_esperados_normal": 0.38,
+  "extremos_2008_2009_2020_pct": 71.6,
+  "ret_min_pct": -60.8,
+  "ret_max_pct": 87.0,
+  "autocorr_vol": {
+    "1": 0.685,
+    "5": 0.529,
+    "21": 0.303,
+    "63": 0.168,
+    "126": 0.103
+  },
+  "autocorr_ret": {
+    "1": -0.104,
+    "5": -0.003,
+    "21": -0.018
+  },
+  "vol_tras_caida_vs_subida_pct": 14.9,
+  "corr_media_calma": 0.327,
+  "corr_media_crisis": 0.573,
+  "corr_por_crisis": {
+    "Crisis 2008": 0.598,
+    "COVID 2020": 0.7,
+    "Inflación 2022": 0.407
+  },
+  "N_activos": 125,
+  "T_observaciones": 504,
+  "parametros_matriz": 7875,
+  "razon_N_T": 0.248,
+  "ev_limite_ruido": 1.648,
+  "ev_sobre_el_ruido": 11,
+  "ev_dentro_del_ruido_pct": 91.2,
+  "ev_mayor": 33.2,
+  "ev_mayor_var_explicada_pct": 26.6,
+  "numero_condicion": 672.0,
+  "variables_panel_limpio": 16
+}

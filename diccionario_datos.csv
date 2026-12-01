@@ -1,0 +1,17 @@
+variable,tipo,descripcion
+date,fecha,Día bursátil
+ticker,texto,Identificador de la acción en bolsa
+open,precio,"Precio de apertura, ajustado por divisiones de acciones"
+high,precio,Precio máximo del día
+low,precio,Precio mínimo del día
+close,precio,Precio de cierre
+volume,entero,Número de acciones negociadas en el día
+ret,logaritmo,"Retorno total de cierre a cierre, incluye dividendos y escisiones"
+r_on,logaritmo,Salto nocturno: del cierre del día anterior a la apertura
+r_oc,logaritmo,Movimiento durante la jornada: de la apertura al cierre
+rv_cc,varianza diaria,Retorno de cierre a cierre al cuadrado
+rv_park,varianza diaria,"Medida de Parkinson (1980), usa máximo y mínimo"
+rv_gk,varianza diaria,"Medida de Garman y Klass (1980), usa apertura, máximo, mínimo y cierre"
+rv_rs,varianza diaria,Medida de Rogers y Satchell (1991)
+rv_d,varianza diaria,Medida diaria principal: salto nocturno al cuadrado más Garman-Klass
+rv_yz,varianza diaria,Medida de Yang y Zhang (2000) sobre ventana móvil de 21 días

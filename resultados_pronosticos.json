@@ -1,0 +1,206 @@
+{
+  "nombres": {
+    "media": "Promedio móvil 22 días",
+    "ewma": "EWMA (0,94)",
+    "har": "HAR",
+    "harlog": "HAR en logaritmos",
+    "linamp": "Lineal ampliado (13 variables)",
+    "gb3": "Gradient boosting (3 variables HAR)",
+    "gb13": "Gradient boosting (13 variables)"
+  },
+  "h1_n_obs": 502750,
+  "h1_n_fechas": 4022,
+  "h1_desde": "2010-01-04",
+  "h1_hasta": "2025-12-29",
+  "h1_tabla": {
+    "media": {
+      "qlike": 0.511,
+      "mse_rel_har": 1.019,
+      "qlike_rel_har": 1.028,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.102
+    },
+    "ewma": {
+      "qlike": 0.4799,
+      "mse_rel_har": 0.974,
+      "qlike_rel_har": 0.965,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.102
+    },
+    "har": {
+      "qlike": 0.4971,
+      "mse_rel_har": 1.0,
+      "qlike_rel_har": 1.0,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": false,
+      "mcs_mse_p": 0.009
+    },
+    "harlog": {
+      "qlike": 0.4303,
+      "mse_rel_har": 0.925,
+      "qlike_rel_har": 0.866,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": false,
+      "mcs_mse_p": 0.092
+    },
+    "linamp": {
+      "qlike": 0.4051,
+      "mse_rel_har": 4.352,
+      "qlike_rel_har": 0.815,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.004,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.138
+    },
+    "gb3": {
+      "qlike": 0.4248,
+      "mse_rel_har": 0.933,
+      "qlike_rel_har": 0.855,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": false,
+      "mcs_mse_p": 0.092
+    },
+    "gb13": {
+      "qlike": 0.3981,
+      "mse_rel_har": 0.899,
+      "qlike_rel_har": 0.801,
+      "mcs_qlike": true,
+      "mcs_qlike_p": 1.0,
+      "mcs_mse": true,
+      "mcs_mse_p": 1.0
+    }
+  },
+  "h1_dias_turbulentos": 202,
+  "h1_sesgo": {
+    "media": {
+      "calma": 1.013,
+      "crisis": 0.948,
+      "dias_turbulentos": 0.624,
+      "qlike_calma": 0.5085,
+      "qlike_crisis": 0.548
+    },
+    "ewma": {
+      "calma": 1.031,
+      "crisis": 0.873,
+      "dias_turbulentos": 0.585,
+      "qlike_calma": 0.478,
+      "qlike_crisis": 0.5063
+    },
+    "har": {
+      "calma": 1.219,
+      "crisis": 0.807,
+      "dias_turbulentos": 0.586,
+      "qlike_calma": 0.5042,
+      "qlike_crisis": 0.3951
+    },
+    "harlog": {
+      "calma": 1.047,
+      "crisis": 0.844,
+      "dias_turbulentos": 0.586,
+      "qlike_calma": 0.4334,
+      "qlike_crisis": 0.3864
+    },
+    "linamp": {
+      "calma": 0.983,
+      "crisis": 1.018,
+      "dias_turbulentos": 0.744,
+      "qlike_calma": 0.4094,
+      "qlike_crisis": 0.3433
+    },
+    "gb3": {
+      "calma": 1.011,
+      "crisis": 0.934,
+      "dias_turbulentos": 0.661,
+      "qlike_calma": 0.4282,
+      "qlike_crisis": 0.3757
+    },
+    "gb13": {
+      "calma": 0.93,
+      "crisis": 0.88,
+      "dias_turbulentos": 0.638,
+      "qlike_calma": 0.4017,
+      "qlike_crisis": 0.3462
+    }
+  },
+  "h1_dm_gb13_vs_harlog": -11.16,
+  "h1_dm_gb13_vs_linamp": -2.82,
+  "h1_dm_linamp_vs_harlog": -9.38,
+  "h1_dm_gb3_vs_harlog": -4.79,
+  "h21_n_obs": 23875,
+  "h21_n_fechas": 191,
+  "h21_desde": "2010-01-29",
+  "h21_hasta": "2025-11-28",
+  "h21_tabla": {
+    "media": {
+      "qlike": 0.3141,
+      "mse_rel_har": 1.439,
+      "qlike_rel_har": 0.894,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.002,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.175
+    },
+    "ewma": {
+      "qlike": 0.2817,
+      "mse_rel_har": 1.167,
+      "qlike_rel_har": 0.802,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.029,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.175
+    },
+    "har": {
+      "qlike": 0.3512,
+      "mse_rel_har": 1.0,
+      "qlike_rel_har": 1.0,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.0,
+      "mcs_mse": false,
+      "mcs_mse_p": 0.031
+    },
+    "harlog": {
+      "qlike": 0.2235,
+      "mse_rel_har": 0.922,
+      "qlike_rel_har": 0.636,
+      "mcs_qlike": false,
+      "mcs_qlike_p": 0.035,
+      "mcs_mse": false,
+      "mcs_mse_p": 0.036
+    },
+    "linamp": {
+      "qlike": 0.212,
+      "mse_rel_har": 0.88,
+      "qlike_rel_har": 0.604,
+      "mcs_qlike": true,
+      "mcs_qlike_p": 1.0,
+      "mcs_mse": true,
+      "mcs_mse_p": 1.0
+    },
+    "gb3": {
+      "qlike": 0.231,
+      "mse_rel_har": 0.996,
+      "qlike_rel_har": 0.658,
+      "mcs_qlike": true,
+      "mcs_qlike_p": 0.201,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.175
+    },
+    "gb13": {
+      "qlike": 0.2427,
+      "mse_rel_har": 1.019,
+      "qlike_rel_har": 0.691,
+      "mcs_qlike": true,
+      "mcs_qlike_p": 0.201,
+      "mcs_mse": true,
+      "mcs_mse_p": 0.175
+    }
+  },
+  "segundos": 246.0
+}
